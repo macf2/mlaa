@@ -1,0 +1,1269 @@
+{
+  "summary": {
+    "chosen_epoch": 8,
+    "val_accuracy_across_folds": {
+      "mean": 0.9983010490735372,
+      "std": 0.0035760619925154086,
+      "n": 5
+    },
+    "val_accuracy_seed_std_per_fold": {
+      "cbapocalypse": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 3
+      },
+      "floodedgrounds": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 3
+      },
+      "scifibase": {
+        "mean": 0.9995934963226318,
+        "std": 0.00035204251133262343,
+        "n": 3
+      },
+      "scififacility": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 3
+      },
+      "suntemple": {
+        "mean": 0.9919117490450541,
+        "std": 0.002136716750328204,
+        "n": 3
+      }
+    }
+  },
+  "runs": [
+    {
+      "fold": "cbapocalypse",
+      "seed": 0,
+      "val_scenes": [
+        "cbapocalypse"
+      ],
+      "history": [
+        {
+          "epoch": 1,
+          "val_loss": 0.05871337652206421,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.04227694869041443,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        },
+        {
+          "epoch": 3,
+          "val_loss": 0.014182631857693195,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        },
+        {
+          "epoch": 4,
+          "val_loss": 0.010092508979141712,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        },
+        {
+          "epoch": 5,
+          "val_loss": 0.007840685546398163,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        },
+        {
+          "epoch": 6,
+          "val_loss": 0.0037295494694262743,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        },
+        {
+          "epoch": 7,
+          "val_loss": 0.003321968950331211,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        },
+        {
+          "epoch": 8,
+          "val_loss": 0.0032562948763370514,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "fold": "cbapocalypse",
+      "seed": 1,
+      "val_scenes": [
+        "cbapocalypse"
+      ],
+      "history": [
+        {
+          "epoch": 1,
+          "val_loss": 0.07779082655906677,
+          "val_accuracy": 0.9994444251060486,
+          "val_per_scene": {
+            "cbapocalypse": 0.9994444251060486
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.05199246481060982,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        },
+        {
+          "epoch": 3,
+          "val_loss": 0.03323235362768173,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        },
+        {
+          "epoch": 4,
+          "val_loss": 0.014540603384375572,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        },
+        {
+          "epoch": 5,
+          "val_loss": 0.007787761278450489,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        },
+        {
+          "epoch": 6,
+          "val_loss": 0.006180667318403721,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        },
+        {
+          "epoch": 7,
+          "val_loss": 0.005647346377372742,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        },
+        {
+          "epoch": 8,
+          "val_loss": 0.005150392651557922,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "fold": "cbapocalypse",
+      "seed": 2,
+      "val_scenes": [
+        "cbapocalypse"
+      ],
+      "history": [
+        {
+          "epoch": 1,
+          "val_loss": 0.05401502922177315,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.02235286869108677,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        },
+        {
+          "epoch": 3,
+          "val_loss": 0.0140591561794281,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        },
+        {
+          "epoch": 4,
+          "val_loss": 0.008161148056387901,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        },
+        {
+          "epoch": 5,
+          "val_loss": 0.007109104655683041,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        },
+        {
+          "epoch": 6,
+          "val_loss": 0.003567126579582691,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        },
+        {
+          "epoch": 7,
+          "val_loss": 0.0034201147500425577,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        },
+        {
+          "epoch": 8,
+          "val_loss": 0.0031683410052210093,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "cbapocalypse": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "fold": "floodedgrounds",
+      "seed": 0,
+      "val_scenes": [
+        "floodedgrounds",
+        "floodedgroundsbridges"
+      ],
+      "history": [
+        {
+          "epoch": 1,
+          "val_loss": 0.046873632818460464,
+          "val_accuracy": 0.9963414669036865,
+          "val_per_scene": {
+            "floodedgrounds": 0.9928571581840515,
+            "floodedgroundsbridges": 1.0
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.021434178575873375,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "floodedgrounds": 1.0,
+            "floodedgroundsbridges": 1.0
+          }
+        },
+        {
+          "epoch": 3,
+          "val_loss": 0.008208800107240677,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "floodedgrounds": 1.0,
+            "floodedgroundsbridges": 1.0
+          }
+        },
+        {
+          "epoch": 4,
+          "val_loss": 0.010439622215926647,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "floodedgrounds": 1.0,
+            "floodedgroundsbridges": 1.0
+          }
+        },
+        {
+          "epoch": 5,
+          "val_loss": 0.003789894049987197,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "floodedgrounds": 1.0,
+            "floodedgroundsbridges": 1.0
+          }
+        },
+        {
+          "epoch": 6,
+          "val_loss": 0.0030598866287618876,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "floodedgrounds": 1.0,
+            "floodedgroundsbridges": 1.0
+          }
+        },
+        {
+          "epoch": 7,
+          "val_loss": 0.005172159057110548,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "floodedgrounds": 1.0,
+            "floodedgroundsbridges": 1.0
+          }
+        },
+        {
+          "epoch": 8,
+          "val_loss": 0.0027160269673913717,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "floodedgrounds": 1.0,
+            "floodedgroundsbridges": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "fold": "floodedgrounds",
+      "seed": 1,
+      "val_scenes": [
+        "floodedgrounds",
+        "floodedgroundsbridges"
+      ],
+      "history": [
+        {
+          "epoch": 1,
+          "val_loss": 0.032227132469415665,
+          "val_accuracy": 0.9979674816131592,
+          "val_per_scene": {
+            "floodedgrounds": 0.9960317611694336,
+            "floodedgroundsbridges": 1.0
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.01952771283686161,
+          "val_accuracy": 0.9979674816131592,
+          "val_per_scene": {
+            "floodedgrounds": 0.9960317611694336,
+            "floodedgroundsbridges": 1.0
+          }
+        },
+        {
+          "epoch": 3,
+          "val_loss": 0.013213609345257282,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "floodedgrounds": 1.0,
+            "floodedgroundsbridges": 1.0
+          }
+        },
+        {
+          "epoch": 4,
+          "val_loss": 0.007618642877787352,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "floodedgrounds": 1.0,
+            "floodedgroundsbridges": 1.0
+          }
+        },
+        {
+          "epoch": 5,
+          "val_loss": 0.0101487310603261,
+          "val_accuracy": 0.9987804889678955,
+          "val_per_scene": {
+            "floodedgrounds": 0.9976190328598022,
+            "floodedgroundsbridges": 1.0
+          }
+        },
+        {
+          "epoch": 6,
+          "val_loss": 0.004805879667401314,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "floodedgrounds": 1.0,
+            "floodedgroundsbridges": 1.0
+          }
+        },
+        {
+          "epoch": 7,
+          "val_loss": 0.004075317643582821,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "floodedgrounds": 1.0,
+            "floodedgroundsbridges": 1.0
+          }
+        },
+        {
+          "epoch": 8,
+          "val_loss": 0.004481906536966562,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "floodedgrounds": 1.0,
+            "floodedgroundsbridges": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "fold": "floodedgrounds",
+      "seed": 2,
+      "val_scenes": [
+        "floodedgrounds",
+        "floodedgroundsbridges"
+      ],
+      "history": [
+        {
+          "epoch": 1,
+          "val_loss": 0.07015080004930496,
+          "val_accuracy": 0.9995934963226318,
+          "val_per_scene": {
+            "floodedgrounds": 0.9992063641548157,
+            "floodedgroundsbridges": 1.0
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.0156822819262743,
+          "val_accuracy": 0.9979674816131592,
+          "val_per_scene": {
+            "floodedgrounds": 0.9960317611694336,
+            "floodedgroundsbridges": 1.0
+          }
+        },
+        {
+          "epoch": 3,
+          "val_loss": 0.01098588202148676,
+          "val_accuracy": 0.9987804889678955,
+          "val_per_scene": {
+            "floodedgrounds": 0.9976190328598022,
+            "floodedgroundsbridges": 1.0
+          }
+        },
+        {
+          "epoch": 4,
+          "val_loss": 0.006108911707997322,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "floodedgrounds": 1.0,
+            "floodedgroundsbridges": 1.0
+          }
+        },
+        {
+          "epoch": 5,
+          "val_loss": 0.005584869533777237,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "floodedgrounds": 1.0,
+            "floodedgroundsbridges": 1.0
+          }
+        },
+        {
+          "epoch": 6,
+          "val_loss": 0.005569943226873875,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "floodedgrounds": 1.0,
+            "floodedgroundsbridges": 1.0
+          }
+        },
+        {
+          "epoch": 7,
+          "val_loss": 0.0030231736600399017,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "floodedgrounds": 1.0,
+            "floodedgroundsbridges": 1.0
+          }
+        },
+        {
+          "epoch": 8,
+          "val_loss": 0.0033252164721488953,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "floodedgrounds": 1.0,
+            "floodedgroundsbridges": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "fold": "scifibase",
+      "seed": 0,
+      "val_scenes": [
+        "scifibase",
+        "scifibasenightstartstop",
+        "scifibasestartstop"
+      ],
+      "history": [
+        {
+          "epoch": 1,
+          "val_loss": 0.08732414245605469,
+          "val_accuracy": 0.9835366010665894,
+          "val_per_scene": {
+            "scifibase": 0.9979674816131592,
+            "scifibasenightstartstop": 0.9366666674613953,
+            "scifibasestartstop": 1.0
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.10986720025539398,
+          "val_accuracy": 0.9662601351737976,
+          "val_per_scene": {
+            "scifibase": 0.9642276167869568,
+            "scifibasenightstartstop": 0.9350000023841858,
+            "scifibasestartstop": 1.0
+          }
+        },
+        {
+          "epoch": 3,
+          "val_loss": 0.0148893678560853,
+          "val_accuracy": 0.9963414669036865,
+          "val_per_scene": {
+            "scifibase": 0.9947154521942139,
+            "scifibasenightstartstop": 0.9958333373069763,
+            "scifibasestartstop": 1.0
+          }
+        },
+        {
+          "epoch": 4,
+          "val_loss": 0.00564085878431797,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scifibase": 1.0,
+            "scifibasenightstartstop": 1.0,
+            "scifibasestartstop": 1.0
+          }
+        },
+        {
+          "epoch": 5,
+          "val_loss": 0.0049321153201162815,
+          "val_accuracy": 0.9997967481613159,
+          "val_per_scene": {
+            "scifibase": 1.0,
+            "scifibasenightstartstop": 0.9991666674613953,
+            "scifibasestartstop": 1.0
+          }
+        },
+        {
+          "epoch": 6,
+          "val_loss": 0.0039495076052844524,
+          "val_accuracy": 0.9995934963226318,
+          "val_per_scene": {
+            "scifibase": 1.0,
+            "scifibasenightstartstop": 0.9983333349227905,
+            "scifibasestartstop": 1.0
+          }
+        },
+        {
+          "epoch": 7,
+          "val_loss": 0.0037235941272228956,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scifibase": 1.0,
+            "scifibasenightstartstop": 1.0,
+            "scifibasestartstop": 1.0
+          }
+        },
+        {
+          "epoch": 8,
+          "val_loss": 0.004852157086133957,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scifibase": 1.0,
+            "scifibasenightstartstop": 1.0,
+            "scifibasestartstop": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "fold": "scifibase",
+      "seed": 1,
+      "val_scenes": [
+        "scifibase",
+        "scifibasenightstartstop",
+        "scifibasestartstop"
+      ],
+      "history": [
+        {
+          "epoch": 1,
+          "val_loss": 0.030609117820858955,
+          "val_accuracy": 0.9947154521942139,
+          "val_per_scene": {
+            "scifibase": 0.9955284595489502,
+            "scifibasenightstartstop": 0.987500011920929,
+            "scifibasestartstop": 1.0
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.017523979768157005,
+          "val_accuracy": 0.9969512224197388,
+          "val_per_scene": {
+            "scifibase": 0.9995934963226318,
+            "scifibasenightstartstop": 0.9883333444595337,
+            "scifibasestartstop": 1.0
+          }
+        },
+        {
+          "epoch": 3,
+          "val_loss": 0.012570577673614025,
+          "val_accuracy": 0.9989837408065796,
+          "val_per_scene": {
+            "scifibase": 1.0,
+            "scifibasenightstartstop": 0.9958333373069763,
+            "scifibasestartstop": 1.0
+          }
+        },
+        {
+          "epoch": 4,
+          "val_loss": 0.014310515485703945,
+          "val_accuracy": 0.9959349632263184,
+          "val_per_scene": {
+            "scifibase": 1.0,
+            "scifibasenightstartstop": 0.9833333492279053,
+            "scifibasestartstop": 1.0
+          }
+        },
+        {
+          "epoch": 5,
+          "val_loss": 0.016315560787916183,
+          "val_accuracy": 0.997560977935791,
+          "val_per_scene": {
+            "scifibase": 1.0,
+            "scifibasenightstartstop": 0.9900000095367432,
+            "scifibasestartstop": 1.0
+          }
+        },
+        {
+          "epoch": 6,
+          "val_loss": 0.005675566848367453,
+          "val_accuracy": 0.9991869926452637,
+          "val_per_scene": {
+            "scifibase": 1.0,
+            "scifibasenightstartstop": 0.996666669845581,
+            "scifibasestartstop": 1.0
+          }
+        },
+        {
+          "epoch": 7,
+          "val_loss": 0.004782103933393955,
+          "val_accuracy": 0.9991869926452637,
+          "val_per_scene": {
+            "scifibase": 1.0,
+            "scifibasenightstartstop": 0.996666669845581,
+            "scifibasestartstop": 1.0
+          }
+        },
+        {
+          "epoch": 8,
+          "val_loss": 0.004662034567445517,
+          "val_accuracy": 0.9993902444839478,
+          "val_per_scene": {
+            "scifibase": 1.0,
+            "scifibasenightstartstop": 0.9975000023841858,
+            "scifibasestartstop": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "fold": "scifibase",
+      "seed": 2,
+      "val_scenes": [
+        "scifibase",
+        "scifibasenightstartstop",
+        "scifibasestartstop"
+      ],
+      "history": [
+        {
+          "epoch": 1,
+          "val_loss": 0.04532644897699356,
+          "val_accuracy": 0.9896341562271118,
+          "val_per_scene": {
+            "scifibase": 0.9995934963226318,
+            "scifibasenightstartstop": 0.9583333134651184,
+            "scifibasestartstop": 1.0
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.018865343183279037,
+          "val_accuracy": 0.9987804889678955,
+          "val_per_scene": {
+            "scifibase": 1.0,
+            "scifibasenightstartstop": 0.9950000047683716,
+            "scifibasestartstop": 1.0
+          }
+        },
+        {
+          "epoch": 3,
+          "val_loss": 0.017605368047952652,
+          "val_accuracy": 0.9977642297744751,
+          "val_per_scene": {
+            "scifibase": 1.0,
+            "scifibasenightstartstop": 0.9908333420753479,
+            "scifibasestartstop": 1.0
+          }
+        },
+        {
+          "epoch": 4,
+          "val_loss": 0.010381011292338371,
+          "val_accuracy": 0.9997967481613159,
+          "val_per_scene": {
+            "scifibase": 1.0,
+            "scifibasenightstartstop": 0.9991666674613953,
+            "scifibasestartstop": 1.0
+          }
+        },
+        {
+          "epoch": 5,
+          "val_loss": 0.019791999831795692,
+          "val_accuracy": 0.9989837408065796,
+          "val_per_scene": {
+            "scifibase": 1.0,
+            "scifibasenightstartstop": 0.9958333373069763,
+            "scifibasestartstop": 1.0
+          }
+        },
+        {
+          "epoch": 6,
+          "val_loss": 0.0044784462079405785,
+          "val_accuracy": 0.9995934963226318,
+          "val_per_scene": {
+            "scifibase": 1.0,
+            "scifibasenightstartstop": 0.9983333349227905,
+            "scifibasestartstop": 1.0
+          }
+        },
+        {
+          "epoch": 7,
+          "val_loss": 0.004598438274115324,
+          "val_accuracy": 0.9995934963226318,
+          "val_per_scene": {
+            "scifibase": 1.0,
+            "scifibasenightstartstop": 0.9983333349227905,
+            "scifibasestartstop": 1.0
+          }
+        },
+        {
+          "epoch": 8,
+          "val_loss": 0.0037701947148889303,
+          "val_accuracy": 0.9993902444839478,
+          "val_per_scene": {
+            "scifibase": 1.0,
+            "scifibasenightstartstop": 0.9975000023841858,
+            "scifibasestartstop": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "fold": "scififacility",
+      "seed": 0,
+      "val_scenes": [
+        "scififacility"
+      ],
+      "history": [
+        {
+          "epoch": 1,
+          "val_loss": 0.03366049379110336,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.061521489173173904,
+          "val_accuracy": 0.9976190328598022,
+          "val_per_scene": {
+            "scififacility": 0.9976190328598022
+          }
+        },
+        {
+          "epoch": 3,
+          "val_loss": 0.006297505926340818,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        },
+        {
+          "epoch": 4,
+          "val_loss": 0.0021730929147452116,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        },
+        {
+          "epoch": 5,
+          "val_loss": 0.012301958166062832,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        },
+        {
+          "epoch": 6,
+          "val_loss": 0.0012347913580015302,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        },
+        {
+          "epoch": 7,
+          "val_loss": 0.0020542775746434927,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        },
+        {
+          "epoch": 8,
+          "val_loss": 0.0029436214827001095,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "fold": "scififacility",
+      "seed": 1,
+      "val_scenes": [
+        "scififacility"
+      ],
+      "history": [
+        {
+          "epoch": 1,
+          "val_loss": 0.07869517058134079,
+          "val_accuracy": 0.9777777791023254,
+          "val_per_scene": {
+            "scififacility": 0.9777777791023254
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.004168793559074402,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        },
+        {
+          "epoch": 3,
+          "val_loss": 0.006516958586871624,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        },
+        {
+          "epoch": 4,
+          "val_loss": 0.004570992663502693,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        },
+        {
+          "epoch": 5,
+          "val_loss": 0.0029070726595818996,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        },
+        {
+          "epoch": 6,
+          "val_loss": 0.0019922489300370216,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        },
+        {
+          "epoch": 7,
+          "val_loss": 0.002539171604439616,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        },
+        {
+          "epoch": 8,
+          "val_loss": 0.0029482028912752867,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "fold": "scififacility",
+      "seed": 2,
+      "val_scenes": [
+        "scififacility"
+      ],
+      "history": [
+        {
+          "epoch": 1,
+          "val_loss": 0.021993549540638924,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.009422825649380684,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        },
+        {
+          "epoch": 3,
+          "val_loss": 0.009601556695997715,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        },
+        {
+          "epoch": 4,
+          "val_loss": 0.002550254575908184,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        },
+        {
+          "epoch": 5,
+          "val_loss": 0.008290067315101624,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        },
+        {
+          "epoch": 6,
+          "val_loss": 0.0053182318806648254,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        },
+        {
+          "epoch": 7,
+          "val_loss": 0.0027739692013710737,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        },
+        {
+          "epoch": 8,
+          "val_loss": 0.0020729582756757736,
+          "val_accuracy": 1.0,
+          "val_per_scene": {
+            "scififacility": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "fold": "suntemple",
+      "seed": 0,
+      "val_scenes": [
+        "suntemple",
+        "suntemplebush",
+        "suntemplelamps"
+      ],
+      "history": [
+        {
+          "epoch": 1,
+          "val_loss": 0.16507723927497864,
+          "val_accuracy": 0.9335784316062927,
+          "val_per_scene": {
+            "suntemple": 0.8745370507240295,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.17402878403663635,
+          "val_accuracy": 0.9139705896377563,
+          "val_per_scene": {
+            "suntemple": 0.8374999761581421,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        },
+        {
+          "epoch": 3,
+          "val_loss": 0.0649838000535965,
+          "val_accuracy": 0.9950980544090271,
+          "val_per_scene": {
+            "suntemple": 0.9907407164573669,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        },
+        {
+          "epoch": 4,
+          "val_loss": 0.07978276908397675,
+          "val_accuracy": 0.9683823585510254,
+          "val_per_scene": {
+            "suntemple": 0.9402777552604675,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        },
+        {
+          "epoch": 5,
+          "val_loss": 0.10007771849632263,
+          "val_accuracy": 0.947549045085907,
+          "val_per_scene": {
+            "suntemple": 0.9009259343147278,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        },
+        {
+          "epoch": 6,
+          "val_loss": 0.045617882162332535,
+          "val_accuracy": 0.9916666746139526,
+          "val_per_scene": {
+            "suntemple": 0.9842592477798462,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        },
+        {
+          "epoch": 7,
+          "val_loss": 0.04420884698629379,
+          "val_accuracy": 0.9914215803146362,
+          "val_per_scene": {
+            "suntemple": 0.9837962985038757,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        },
+        {
+          "epoch": 8,
+          "val_loss": 0.041271574795246124,
+          "val_accuracy": 0.9928921461105347,
+          "val_per_scene": {
+            "suntemple": 0.9865740537643433,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "fold": "suntemple",
+      "seed": 1,
+      "val_scenes": [
+        "suntemple",
+        "suntemplebush",
+        "suntemplelamps"
+      ],
+      "history": [
+        {
+          "epoch": 1,
+          "val_loss": 0.18364399671554565,
+          "val_accuracy": 0.9120097756385803,
+          "val_per_scene": {
+            "suntemple": 0.8337963223457336,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.13472715020179749,
+          "val_accuracy": 0.9377450942993164,
+          "val_per_scene": {
+            "suntemple": 0.8824074268341064,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        },
+        {
+          "epoch": 3,
+          "val_loss": 0.1097547635436058,
+          "val_accuracy": 0.954901933670044,
+          "val_per_scene": {
+            "suntemple": 0.914814829826355,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        },
+        {
+          "epoch": 4,
+          "val_loss": 0.09919478744268417,
+          "val_accuracy": 0.9610294103622437,
+          "val_per_scene": {
+            "suntemple": 0.9263888597488403,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        },
+        {
+          "epoch": 5,
+          "val_loss": 0.057638004422187805,
+          "val_accuracy": 0.9865196347236633,
+          "val_per_scene": {
+            "suntemple": 0.9745370149612427,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        },
+        {
+          "epoch": 6,
+          "val_loss": 0.05996532738208771,
+          "val_accuracy": 0.9813725352287292,
+          "val_per_scene": {
+            "suntemple": 0.9648148417472839,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        },
+        {
+          "epoch": 7,
+          "val_loss": 0.05354117974638939,
+          "val_accuracy": 0.9857842922210693,
+          "val_per_scene": {
+            "suntemple": 0.9731481671333313,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        },
+        {
+          "epoch": 8,
+          "val_loss": 0.039806216955184937,
+          "val_accuracy": 0.9933823347091675,
+          "val_per_scene": {
+            "suntemple": 0.987500011920929,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "fold": "suntemple",
+      "seed": 2,
+      "val_scenes": [
+        "suntemple",
+        "suntemplebush",
+        "suntemplelamps"
+      ],
+      "history": [
+        {
+          "epoch": 1,
+          "val_loss": 0.19849787652492523,
+          "val_accuracy": 0.9105392098426819,
+          "val_per_scene": {
+            "suntemple": 0.8310185074806213,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.11314230412244797,
+          "val_accuracy": 0.9637255072593689,
+          "val_per_scene": {
+            "suntemple": 0.9314814805984497,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        },
+        {
+          "epoch": 3,
+          "val_loss": 0.21298959851264954,
+          "val_accuracy": 0.9083333611488342,
+          "val_per_scene": {
+            "suntemple": 0.8425925970077515,
+            "suntemplebush": 0.9484848380088806,
+            "suntemplelamps": 1.0
+          }
+        },
+        {
+          "epoch": 4,
+          "val_loss": 0.0611741878092289,
+          "val_accuracy": 0.9838235378265381,
+          "val_per_scene": {
+            "suntemple": 0.9694444537162781,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        },
+        {
+          "epoch": 5,
+          "val_loss": 0.0530904084444046,
+          "val_accuracy": 0.9879902005195618,
+          "val_per_scene": {
+            "suntemple": 0.977314829826355,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        },
+        {
+          "epoch": 6,
+          "val_loss": 0.04738546535372734,
+          "val_accuracy": 0.9928921461105347,
+          "val_per_scene": {
+            "suntemple": 0.9865740537643433,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        },
+        {
+          "epoch": 7,
+          "val_loss": 0.04292476922273636,
+          "val_accuracy": 0.9950980544090271,
+          "val_per_scene": {
+            "suntemple": 0.9907407164573669,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        },
+        {
+          "epoch": 8,
+          "val_loss": 0.04741700738668442,
+          "val_accuracy": 0.9894607663154602,
+          "val_per_scene": {
+            "suntemple": 0.9800925850868225,
+            "suntemplebush": 1.0,
+            "suntemplelamps": 1.0
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+venv
+data
+*.pt
+__pycache__
+part1/results/baseline_features.npz
+*.npz
+
+data_clean
+data_raw
+make_clean_data.py

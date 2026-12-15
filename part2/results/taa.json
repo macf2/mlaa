@@ -1,0 +1,26 @@
+{
+  "settings": {
+    "alpha": 0.3,
+    "gamma": 0.75
+  },
+  "test": {
+    "psnr": {
+      "mean": 30.95155143737793,
+      "per_scene": {
+        "abandonedschool": 29.99916648864746,
+        "seaport": 29.111839294433594,
+        "spaceshipdemo": 32.82379150390625
+      }
+    }
+  },
+  "no_anti_aliasing_test": {
+    "psnr": {
+      "mean": 27.88678550720215,
+      "per_scene": {
+        "abandonedschool": 27.896635055541992,
+        "seaport": 25.362442016601562,
+        "spaceshipdemo": 29.139108657836914
+      }
+    }
+  }
+}

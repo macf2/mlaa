@@ -1,0 +1,19 @@
+{
+  "hf_logreg": {
+    "cv_fold_accuracy": {
+      "cbapocalypse": 0.9111111111111111,
+      "floodedgrounds": 0.691869918699187,
+      "scifibase": 0.8308943089430895,
+      "scififacility": 0.95,
+      "suntemple": 0.7575980392156862
+    },
+    "cv_mean": 0.8282946755938149,
+    "cv_std": 0.10640398813378137,
+    "test_accuracy": 0.666,
+    "test_per_scene": {
+      "abandonedschool": 0.5475,
+      "seaport": 0.9583333333333334,
+      "spaceshipdemo": 0.6383333333333333
+    }
+  }
+}

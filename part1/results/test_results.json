@@ -1,0 +1,110 @@
+{
+  "summary": {
+    "epoch": 8,
+    "test_accuracy": {
+      "mean": 0.9994444648424784,
+      "std": 0.00038490669494187614,
+      "n": 3
+    },
+    "test_loss": {
+      "mean": 0.011487326584756374,
+      "std": 0.00340003823200598,
+      "n": 3
+    },
+    "test_per_scene": {
+      "abandonedschool": {
+        "mean": 0.9986111124356588,
+        "std": 0.0009622495309758375,
+        "n": 3
+      },
+      "seaport": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 3
+      },
+      "spaceshipdemo": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 3
+      }
+    },
+    "confusion_summed_over_seeds": [
+      [
+        4495,
+        5
+      ],
+      [
+        0,
+        4500
+      ]
+    ]
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "test": {
+        "loss": 0.009829140268266201,
+        "accuracy": 0.999666690826416,
+        "per_scene": {
+          "abandonedschool": 0.9991666674613953,
+          "seaport": 1.0,
+          "spaceshipdemo": 1.0
+        },
+        "confusion": [
+          [
+            1499,
+            1
+          ],
+          [
+            0,
+            1500
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 1,
+      "test": {
+        "loss": 0.009234525263309479,
+        "accuracy": 0.999666690826416,
+        "per_scene": {
+          "abandonedschool": 0.9991666674613953,
+          "seaport": 1.0,
+          "spaceshipdemo": 1.0
+        },
+        "confusion": [
+          [
+            1499,
+            1
+          ],
+          [
+            0,
+            1500
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 2,
+      "test": {
+        "loss": 0.015398314222693443,
+        "accuracy": 0.9990000128746033,
+        "per_scene": {
+          "abandonedschool": 0.9975000023841858,
+          "seaport": 1.0,
+          "spaceshipdemo": 1.0
+        },
+        "confusion": [
+          [
+            1497,
+            3
+          ],
+          [
+            0,
+            1500
+          ]
+        ]
+      }
+    }
+  ]
+}
