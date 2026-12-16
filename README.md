@@ -12,7 +12,9 @@ pip install -r requirements.txt
 
 ### 2. Get the data
 
-Download the dataset from OneDrive: https://uvmoffice-my.sharepoint.com/:f:/g/personal/cfarrel4_uvm_edu/IgCcZsPpQxj2TJ4Z0dHqlu4XARY_TNThZ88_WAEnBDHp-dc?e=8ah2fQ
+Download the dataset from OneDrive: 
+https://uvmoffice-my.sharepoint.com/:f:/g/personal/cfarrel4_uvm_edu/IgCczxV9zpU-T4Dgnu0XlFncAdEwolh9-xLjHRrkjKA17ho?e=0Ewmly
+
 
 This link is valid for anyone inside UVM.
 
